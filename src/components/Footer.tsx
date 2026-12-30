@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Shield, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 export interface FooterProps {
   onNavigate: (sectionId: string) => void;
@@ -14,8 +14,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenQuote }) => {
           {/* Column 1: Brand (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#097945] flex items-center justify-center text-white font-black text-xl shadow-[0_0_12px_rgba(9,121,69,0.5)]">
-                AI
+              <div className="relative w-12 h-12 shrink-0 rounded-xl border border-white/15 bg-[#111d29] p-1 shadow-[5px_5px_12px_rgba(5,10,16,0.65),-2px_-2px_8px_rgba(42,62,80,0.35),inset_0_1px_1px_rgba(255,255,255,0.08)]">
+                <img
+                  src="/images/brand/amrita-ai-mark.png"
+                  alt="Amrita Infotech"
+                  className="h-full w-full rounded-[7px] object-contain"
+                />
+                <span className="absolute -bottom-1 -right-1 h-3 w-3 rounded-full border-2 border-[#0e1620] bg-[#4ade80] shadow-[0_0_8px_rgba(74,222,128,0.7)]" />
               </div>
               <div>
                 <h4 className="font-sans text-xl font-extrabold tracking-tight text-white">

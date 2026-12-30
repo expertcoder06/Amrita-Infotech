@@ -13,7 +13,7 @@ export const AboutSection: React.FC = () => {
       <IndustrialCard
         withScrews
         withVents
-        modelNumber="CORP-DOSSIER // 01"
+        modelNumber="" 
         badge="CERTIFIED PARTNER"
         className="p-6 sm:p-10"
       >
@@ -71,40 +71,44 @@ export const AboutSection: React.FC = () => {
 
           {/* Right Column: Leadership Quote Card matching Image 2 */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl bg-[#f0f2f5] p-6 sm:p-8 shadow-[8px_8px_18px_#babecc,-8px_-8px_18px_#ffffff] border border-white/80 space-y-6">
+            <div className="relative rounded-2xl bg-[#f0f2f5] p-3 sm:p-4 shadow-[8px_8px_18px_#babecc,-8px_-8px_18px_#ffffff] border border-white/80 space-y-4">
               {/* Corner screws for physical skeuomorphism */}
-              <div className="absolute top-3 left-3 w-2.5 h-2.5 rounded-full bg-[#d1d9e6] shadow-[inset_1px_1px_1.5px_#a3b1c6] pointer-events-none" />
-              <div className="absolute top-3 right-3 w-2.5 h-2.5 rounded-full bg-[#d1d9e6] shadow-[inset_1px_1px_1.5px_#a3b1c6] pointer-events-none" />
+              <div className="absolute z-20 top-5 left-5 w-2.5 h-2.5 rounded-full bg-[#d1d9e6] shadow-[inset_1px_1px_1.5px_#a3b1c6] pointer-events-none" />
+              <div className="absolute z-20 top-5 right-5 w-2.5 h-2.5 rounded-full bg-[#d1d9e6] shadow-[inset_1px_1px_1.5px_#a3b1c6] pointer-events-none" />
 
-              {/* Leader Avatar & Title Header */}
-              <div className="flex items-center gap-4">
-                {/* Monogram Box "RP" */}
-                <div className="w-14 h-14 rounded-xl bg-[#1b2838] shadow-[3px_3px_8px_rgba(27,40,56,0.35),-2px_-2px_4px_#ffffff] flex items-center justify-center text-white shrink-0 border border-white/10">
-                  <span className="font-mono text-xl font-extrabold tracking-tight">RP</span>
-                </div>
-
-                <div className="space-y-0.5">
-                  <h3 className="font-sans text-lg font-extrabold text-[#2d3436] tracking-tight">
-                    Rajendra N. Pattanayak
-                  </h3>
-                  <p className="font-mono text-xs font-bold text-[#4a5568]">
-                    Managing Director & Lead Systems Engineer
-                  </p>
+              {/* Leadership Portrait */}
+              <div className="relative overflow-hidden rounded-xl border border-white/90 bg-[#d1d9e6] shadow-[inset_3px_3px_7px_#babecc,inset_-3px_-3px_7px_#ffffff]">
+                <img
+                  src="/images/leadership/rajendra-patnayak.jpeg"
+                  alt="Rajendra Nath Pattanayak, Managing Director of Amrita Infotech"
+                  className="block h-[290px] sm:h-[330px] lg:h-[310px] xl:h-[350px] w-full object-cover object-[center_18%]"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#101b29]/95 via-[#101b29]/55 to-transparent" />
+                <div className="absolute left-5 right-5 bottom-4 flex items-end justify-between gap-3">
+                  <div>
+                    <h3 className="mt-1 font-sans text-lg sm:text-xl font-extrabold text-white tracking-tight">
+                      Rajendra N. Pattanayak
+                    </h3>
+                    <p className="mt-0.5 font-mono text-[10px] sm:text-xs font-bold text-white/75">
+                      Managing Director & Lead Systems Engineer
+                    </p>
+                  </div>
                 </div>
               </div>
 
               {/* Quote Block */}
-              <blockquote className="font-sans text-sm sm:text-base italic text-[#4a5568] leading-relaxed relative pl-3 border-l-2 border-[#097945]/40">
-                “Our philosophy is uncompromising technical diligence: we build solutions that operate
-                seamlessly 24 hours a day, 365 days a year without downtime.”
-              </blockquote>
+              <div className="px-2 sm:px-3">
+                <blockquote className="font-sans text-sm sm:text-[15px] italic text-[#4a5568] leading-relaxed relative pl-4 border-l-2 border-[#097945]/50">
+                  “We build solutions that operate seamlessly 24 hours a day, 365 days a year—
+                  without downtime.”
+                </blockquote>
+              </div>
 
               {/* Government Approved Verification Badge */}
-              <div className="pt-2 border-t border-[#d1d9e6]/70 flex items-center justify-between">
+              <div className="mx-1 pt-3 border-t border-[#d1d9e6]/70 flex items-center justify-between">
                 <div className="flex items-center gap-2 text-xs font-mono">
-                  <span className="text-[#4a5568] font-bold">Government Registered</span>
                   <span className="font-extrabold text-[#097945] bg-[#097945]/10 px-2 py-0.5 rounded border border-[#097945]/20">
-                    Vendor Approved
+                    Government Registered
                   </span>
                 </div>
                 <Shield size={16} className="text-[#097945]" />
@@ -120,9 +124,11 @@ export const AboutSection: React.FC = () => {
           <div className="relative w-full max-w-2xl rounded-2xl bg-[#e0e5ec] p-6 sm:p-8 shadow-[16px_16px_32px_rgba(0,0,0,0.3)] border border-white/60 space-y-6 max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between pb-4 border-b border-[#babecc]/60">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg bg-[#1b2838] flex items-center justify-center text-white font-mono font-bold">
-                  RP
-                </div>
+                <img
+                  src="/images/leadership/rajendra-patnayak.jpeg"
+                  alt=""
+                  className="w-12 h-12 rounded-lg object-cover object-[center_18%] border-2 border-white shadow-[3px_3px_7px_#babecc]"
+                />
                 <div>
                   <h3 className="font-sans text-lg font-extrabold text-[#2d3436]">
                     Mr. Rajendra Nath Pattanayak

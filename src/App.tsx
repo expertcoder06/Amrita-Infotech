@@ -6,7 +6,6 @@ import {
   FolderKanban,
 } from 'lucide-react';
 import { AmritaHeader } from './components/AmritaHeader.tsx';
-import { SolarTelemetryConsole } from './components/SolarTelemetryConsole.tsx';
 import { StatsBar } from './components/StatsBar.tsx';
 import { AboutSection } from './components/AboutSection.tsx';
 import { CoreServicesSection } from './components/CoreServicesSection.tsx';
@@ -125,11 +124,6 @@ export default function App() {
                   <span>Direct PM Surya Ghar Subsidy</span>
                 </div>
               </div>
-            </div>
-
-            {/* Right Column: Hero Visual Console (1.2 MW+ Deployed & 2,500+ Cameras) */}
-            <div className="lg:col-span-5">
-              <SolarTelemetryConsole />
             </div>
           </div>
         </div>

@@ -78,28 +78,28 @@ export const FeaturedProjectsSection: React.FC<FeaturedProjectsSectionProps> = (
         ],
       },
     },
-    {
-      id: 'bokaro-hub',
-      title: 'Bokaro Industrial Hub',
-      location: 'Bokaro Steel Industrial Zone',
-      badge: 'Perimeter Defense & LAN',
-      grade: 'Industrial Plant',
-      scope: '4 km Perimeter + Robust Infrastructure',
-      description:
-        'Enterprise perimeter security involving long-range thermal cameras, biometric turnstiles, and a ruggedized industrial network switch infrastructure resilient against high-dust and harsh factory conditions.',
-      imageBg: 'from-orange-950 to-neutral-900',
-      tagline: 'Harsh Environment Heavy Industry Defense',
-      fullDetails: {
-        client: 'Bokaro Steel City Industrial Fabricators',
-        turnkeyTimeline: '60 Days Turnkey Execution',
-        specifications: [
-          '4 km High-Vibration Resistant Perimeter Intrusion Sensing Fiber',
-          'IP67 Dustproof Long-Range Thermal Cameras with High-Temperature Resistance',
-          'Industrial Ruggedized DIN-Rail Managed Switches with dual power redundancy',
-          'Turnstile Access Control with automated gate barrier interlocking',
-        ],
-      },
-    },
+    // {
+    //   id: 'bokaro-hub',
+    //   title: 'Bokaro Industrial Hub',
+    //   location: 'Bokaro Steel Industrial Zone',
+    //   badge: 'Perimeter Defense & LAN',
+    //   grade: 'Industrial Plant',
+    //   scope: '4 km Perimeter + Robust Infrastructure',
+    //   description:
+    //     'Enterprise perimeter security involving long-range thermal cameras, biometric turnstiles, and a ruggedized industrial network switch infrastructure resilient against high-dust and harsh factory conditions.',
+    //   imageBg: 'from-orange-950 to-neutral-900',
+    //   tagline: 'Harsh Environment Heavy Industry Defense',
+    //   fullDetails: {
+    //     client: 'Bokaro Steel City Industrial Fabricators',
+    //     turnkeyTimeline: '60 Days Turnkey Execution',
+    //     specifications: [
+    //       '4 km High-Vibration Resistant Perimeter Intrusion Sensing Fiber',
+    //       'IP67 Dustproof Long-Range Thermal Cameras with High-Temperature Resistance',
+    //       'Industrial Ruggedized DIN-Rail Managed Switches with dual power redundancy',
+    //       'Turnstile Access Control with automated gate barrier interlocking',
+    //     ],
+    //   },
+    // },
   ];
 
   return (

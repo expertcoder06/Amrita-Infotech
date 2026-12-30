@@ -44,12 +44,14 @@ export const AmritaHeader: React.FC<AmritaHeaderProps> = ({
           onClick={() => handleLinkClick('home')}
           className="flex items-center gap-3 cursor-pointer select-none group"
         >
-          {/* Logo icon with solar/security emblem and glass refraction */}
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0b9354] to-[#097945] shadow-[0_4px_12px_rgba(9,121,69,0.25),inset_0_1px_1px_rgba(255,255,255,0.6)] flex items-center justify-center text-white border border-white/40 transition-transform group-hover:scale-105">
-            <div className="relative">
-              <Sun size={20} className="text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)]" />
-              <div className="absolute -bottom-1 -right-1 w-2.5 h-2.5 rounded-full bg-[#ff4757] ring-1.5 ring-white shadow-xs" />
-            </div>
+          {/* Branded Amrita AI mark in a tactile glass frame */}
+          <div className="relative w-11 h-11 shrink-0 rounded-xl border border-white/90 bg-white/80 p-1 shadow-[4px_4px_9px_rgba(163,177,198,0.45),-3px_-3px_8px_rgba(255,255,255,0.95),inset_0_1px_1px_#ffffff] transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-1">
+            <img
+              src="/images/brand/amrita-ai-mark.png"
+              alt="Amrita Infotech"
+              className="h-full w-full rounded-[7px] object-contain"
+            />
+            <span className="absolute -bottom-1 -right-1 h-3 w-3 rounded-full border-2 border-white bg-[#097945] shadow-[0_2px_5px_rgba(9,121,69,0.35)]" />
           </div>
 
           <div>
